@@ -21,5 +21,5 @@ This is a Python script that automatically organizes files in a selected folder 
 1. Install Python on your computer
 2. Open the script and update the folder path:
    ```python
-   folder_path = "C:/Users/ Matenzhe/Downloads"
+   folder_path = "C:/Users/Matenzhe/Downloads"
  
